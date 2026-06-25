@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "new-president-optical",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3890,
+      "cwd": "C:/Users/Sreeraj H/projects/freelance projects/new-president-optical"
+    }
+  ]
+}
