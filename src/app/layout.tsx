@@ -49,7 +49,29 @@ const jsonLd = {
   "@type": "Optician",
   name: clinic.name,
   url: clinic.url,
-  image: `${clinic.url}/images/storefront.jpg`,
+  image: `${clinic.url}/images/storefront.png`,
+  telephone: clinic.phones.mobile,
+  contactPoint: [
+    {
+      "@type": "ContactPoint",
+      telephone: clinic.phones.mobile,
+      contactType: "customer service",
+      areaServed: "IN",
+      availableLanguage: ["en", "kn", "hi"],
+    },
+    {
+      "@type": "ContactPoint",
+      telephone: clinic.phones.mobile2,
+      contactType: "customer service",
+      areaServed: "IN",
+    },
+    {
+      "@type": "ContactPoint",
+      telephone: clinic.phones.landline,
+      contactType: "customer service",
+      areaServed: "IN",
+    },
+  ],
   address: {
     "@type": "PostalAddress",
     streetAddress: `${clinic.address.line1}, ${clinic.address.line2}`,

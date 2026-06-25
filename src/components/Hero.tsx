@@ -38,21 +38,38 @@ export default function Hero() {
 
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <a
+              href={clinic.whatsapp.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full bg-marigold px-6 py-3.5 text-sm font-bold text-charcoal shadow-lift transition hover:bg-marigold-deep hover:text-white"
+            >
+              <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden>
+                <path
+                  fill="currentColor"
+                  d="M8 .8a7.2 7.2 0 0 0-6.1 11l-1 3.7 3.8-1A7.2 7.2 0 1 0 8 .8zm4.1 10c-.2.5-1 1-1.5 1.1-.4.1-.9.1-1.5-.1-.3-.1-.8-.3-1.4-.6-2.5-1.1-4.1-3.6-4.2-3.7-.1-.2-1-1.3-1-2.5s.6-1.8.8-2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.8 2c.1.2 0 .3 0 .5 0 .1-.2.3-.3.5l-.3.3c-.1.1-.2.2-.1.5.2.3.7 1.1 1.4 1.8.9.8 1.7 1 1.9 1.1.2.1.4.1.5 0 .1-.1.6-.7.8-.9.2-.2.3-.2.5-.1.2.1 1.4.7 1.7.8.3.1.4.2.5.3 0 .2 0 .7-.2 1.1z"
+                />
+              </svg>
+              WhatsApp us
+            </a>
+            <a
+              href={`tel:${clinic.phones.mobile}`}
+              className="inline-flex items-center gap-2 rounded-full bg-charcoal px-6 py-3.5 text-sm font-bold text-paper shadow-lift transition hover:bg-charcoal/90"
+            >
+              <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden>
+                <path
+                  fill="currentColor"
+                  d="M3 4.2c0-.7.5-1.2 1.2-1.2h1.6c.5 0 1 .4 1.1.9l.6 2.4c.1.5-.1 1-.5 1.2L6 8.1c.9 1.6 2.3 3 3.9 3.9l.6-1c.3-.4.8-.6 1.2-.5l2.4.6c.5.1.9.6.9 1.1v1.6c0 .7-.5 1.2-1.2 1.2C7.6 15 1 8.4 1 4.2"
+                />
+              </svg>
+              Call {clinic.phones.mobileDisplay}
+            </a>
+            <a
               href={clinic.mapsDirections}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-full bg-charcoal px-6 py-3.5 text-sm font-bold text-paper shadow-lift transition hover:bg-charcoal/90"
-            >
-              Get directions
-              <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden>
-                <path d="M3 8h9m0 0L8.5 4.5M12 8l-3.5 3.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            </a>
-            <a
-              href="#visit"
               className="inline-flex items-center gap-2 rounded-full border-2 border-charcoal bg-paper px-6 py-3 text-sm font-bold text-charcoal transition hover:bg-stone"
             >
-              Visit us
+              Get directions
             </a>
           </div>
 

@@ -15,6 +15,18 @@ export const clinic = {
     lat: 12.9483,
     lng: 77.5718,
   },
+  phones: {
+    landline: "+918026619776",
+    landlineDisplay: "080 2661 9776",
+    mobile: "+917892430573",
+    mobileDisplay: "78924 30573",
+    mobile2: "+919019586603",
+    mobile2Display: "90195 86603",
+  },
+  whatsapp: {
+    number: "917892430573",
+    link: "https://wa.me/917892430573?text=Hi%2C%20I%27d%20like%20to%20visit%20New%20President%20Optical%20House.",
+  },
   rating: {
     score: 4.8,
     count: 233,

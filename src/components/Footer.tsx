@@ -33,6 +33,17 @@ export default function Footer() {
               <br />
               {clinic.address.city} {clinic.address.zip}
             </p>
+            <div className="mt-4 text-sm leading-relaxed tabular">
+              <a href={`tel:${clinic.phones.mobile}`} className="block font-semibold text-paper transition hover:text-marigold">
+                {clinic.phones.mobileDisplay}
+              </a>
+              <a href={`tel:${clinic.phones.mobile2}`} className="block font-semibold text-paper transition hover:text-marigold">
+                {clinic.phones.mobile2Display}
+              </a>
+              <a href={`tel:${clinic.phones.landline}`} className="block text-paper/60 transition hover:text-marigold">
+                {clinic.phones.landlineDisplay}
+              </a>
+            </div>
           </div>
 
           <div>
